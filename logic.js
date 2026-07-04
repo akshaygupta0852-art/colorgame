@@ -245,10 +245,11 @@ answerOption.forEach((btn) => {
 
 resetColor.addEventListener("click", () => {
   colorScreen.style.backgroundColor = updateColor();
+  randomOptionsText();
 });
 
 dialogBut.addEventListener("click", () => {
   colorScreen.style.backgroundColor = updateColor();
-  randomOptionsText()
+  randomOptionsText();
   dialog.close();
 });
