@@ -243,11 +243,6 @@ answerOption.forEach((btn) => {
 
 // Change color or restart
 
-resetColor.addEventListener("click", () => {
-  colorScreen.style.backgroundColor = updateColor();
-  randomOptionsText();
-});
-
 dialogBut.addEventListener("click", () => {
   colorScreen.style.backgroundColor = updateColor();
   randomOptionsText();

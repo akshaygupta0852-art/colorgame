@@ -23,24 +23,6 @@ body {
   height: 300px;
   width: 500px;
 }
-#changeColor {
-  background-color: transparent;
-  outline: none;
-  border: none;
-  margin: 10px 0 0 0;
-  cursor: pointer;
-  transition: all 0.2s ease-in;
-}
-#changeColor img:active {
-  appearance: none;
-  rotate: 360deg;
-}
-#changeColor img {
-  color: black;
-  height: 30px;
-  width: 30px;
-  transition: all 0.3s linear;
-}
 #actions {
   display: flex;
   flex-direction: column;
