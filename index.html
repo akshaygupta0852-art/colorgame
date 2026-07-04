@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the color : Akshay</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="displayColor"></div>
+    <div id="actions">
+      <div class="actionsChancesLives">
+        <span>Streaks :</span>
+        <span id="streaks"></span>
+      </div>
+      <div>
+        <button type="reset" id="changeColor">
+          <img src="arrow-rotate-right-solid-full.svg" />
+        </button>
+      </div>
+    </div>
+    <div class="optionsContainer">
+      <button class="answerOptionBtn"></button>
+      <button class="answerOptionBtn"></button>
+      <button class="answerOptionBtn"></button>
+      <button class="answerOptionBtn"></button>
+    </div>
+    <dialog id="dialogBox">
+      <div id="msgContainer">
+        <h2 id="msgHead"></h2>
+        <span id="msg"></span>
+        <div>
+          <button id="buttonMsgContainer">continue</button>
+        </div>
+      </div>
+    </dialog>
+    <script src="logic.js"></script>
+  </body>
+</html>
